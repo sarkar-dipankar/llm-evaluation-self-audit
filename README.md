@@ -1,5 +1,7 @@
 # LLM evaluation self-audit
 
+[![License](https://img.shields.io/github/license/sarkar-dipankar/llm-evaluation-self-audit)](LICENSE)
+
 Public reproducibility artifact for **How Reproducible Are Evaluation Conclusions? A Self-Audit of LLM-Inferred Prompt Structure**, by **Dipankar Sarkar, Skelf Research**.
 
 - Paper: https://arxiv.org/abs/2609.30074
@@ -48,6 +50,15 @@ For Rust-based companion experiments, build the workspace in `tool/` and follow 
 The arXiv paper and original author-contributed materials were released with the arXiv submission under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the full text is in `LICENSE`. Third-party prompt files and style files retain their original terms; `corpus/MANIFEST.csv` records prompt-source repositories, revisions, URLs, and licenses. Do not interpret the paper license as replacing third-party terms.
 
 The repository contains a release snapshot, not the private working repository or its history. Raw evidence and scientific claims are unchanged from the published artifact.
+
+## Releasing
+
+To cut a release:
+
+1. Move the entries under `## [Unreleased]` in [CHANGELOG.md](CHANGELOG.md) into a new `## [X.Y.Z] - YYYY-MM-DD` section and add its compare link.
+2. Tag that commit `vX.Y.Z` and push the tag: `git tag vX.Y.Z && git push origin vX.Y.Z`.
+
+The release workflow then creates the GitHub Release with that CHANGELOG section as its notes. It fails if the section is missing.
 
 ## Citation
 
